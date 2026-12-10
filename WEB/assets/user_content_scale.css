@@ -1,0 +1,73 @@
+/* Overview reference: 16px gaps, 18x20px panels, 22px corners, 1.05rem section titles. */
+.st-key-user_workspace {
+    --user-panel-gap: 16px;
+    --user-panel-radius: 22px;
+    --user-section-size: 1.05rem;
+    --user-label-size: .82rem;
+    --user-value-size: clamp(1.2rem,1.65vw,1.6rem);
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) {
+    padding: 18px 24px 24px !important;
+    gap: var(--user-panel-gap) !important;
+    font-family: 'Segoe UI',Arial,sans-serif;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) > div,
+.st-key-user_workspace .st-key-user_page_content :is(.st-key-upload_page,.st-key-prediction_page,.st-key-anomaly_page,.st-key-bill_page,.st-key-sim_page,.st-key-rec_page,.st-key-history_page,.st-key-profile_page) {
+    gap: var(--user-panel-gap) !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) [data-testid="stHorizontalBlock"] { column-gap: var(--user-panel-gap) !important; }
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is(
+ .st-key-upload_source_card,.st-key-upload_guide,.st-key-upload_session_note,.st-key-upload_empty,.st-key-upload_preview,.st-key-upload_analysis,
+ .st-key-prediction_environment,.st-key-prediction_lags,.st-key-prediction_output,
+ .st-key-anomaly_controls,.st-key-anomaly_chart,.st-key-anomaly_advice,.st-key-anomaly_history,
+ .st-key-bill_inputs,.st-key-bill_summary,.st-key-bill_presets,.st-key-bill_chart,.st-key-bill_table,
+ .st-key-sim_controls,.st-key-sim_results,.st-key-sim_energy,.st-key-sim_cost,
+ .st-key-rec_controls,.st-key-rec_advice,.st-key-rec_guide,.st-key-history_chart,.st-key-history_table,.st-key-profile_identity,
+ [data-testid="stForm"]) {
+    padding: 18px 20px !important;
+    border-radius: var(--user-panel-radius) !important;
+    border-color: #dfebe7 !important;
+    box-shadow: 0 5px 20px #17442d0d !important;
+    gap: var(--user-panel-gap) !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is(h1,.profile-heading h1,.bill-masthead h1) {
+    font-size: clamp(1.45rem,2vw,1.85rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.25 !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is(h2,h3,h4),
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is(h2,h3,h4) :is(p,strong,div) {
+    font-size: var(--user-section-size) !important;
+    line-height: 1.4 !important;
+    font-weight: 800 !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is([data-testid="stCaptionContainer"] p,.profile-heading p,.bill-masthead-copy p) {
+    font-size: var(--user-label-size) !important;
+    line-height: 1.5 !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is([data-testid="stWidgetLabel"] p,[data-testid="stMetricLabel"] p,.sim-control-label strong) {
+    font-size: .9rem !important;
+    line-height: 1.4 !important;
+    font-weight: 600 !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) [data-testid="stMetricValue"],
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) [data-testid="stMetricValue"] * {
+    font-size: var(--user-value-size) !important;
+    line-height: 1.25 !important;
+    font-weight: 800 !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is(input,[data-baseweb="select"],button p,.sim-control-reading) {
+    font-size: .9rem !important;
+    line-height: 1.4 !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is(input,button) { min-height: 42px; }
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) [data-testid="stAlert"] p { font-size: .9rem !important; line-height: 1.5 !important; }
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is(.anomaly-kpi,.history-kpi) {
+    min-height:126px !important; padding:18px 20px !important; border-radius:20px !important;
+}
+.st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) :is(.anomaly-kpi,.history-kpi) strong { font-size:var(--user-value-size) !important; }
+.st-key-user_workspace .st-key-user_page_content :is(.st-key-profile_contact,.st-key-profile_password) { margin-top:16px; }
+@media(max-width:700px) {
+    .st-key-user_workspace .st-key-user_page_content:not(:has(.st-key-user_home)) { padding:14px 12px !important; }
+    .st-key-user_workspace { --user-panel-gap:12px; }
+}

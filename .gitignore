@@ -1,0 +1,34 @@
+# Local Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local accounts, prediction history and database backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+secrets.toml
+*.pem
+*.key
+
+# Household data is distributed as a ZIP to stay under GitHub's file limit
+individual+household+electric+power+consumption/household_power_consumption.txt
+
+# Local drafts and temporary outputs
+WEB/backups/
+tmp/
+*.log
+Thumbs.db
+.DS_Store

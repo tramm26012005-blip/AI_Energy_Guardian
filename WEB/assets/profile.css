@@ -1,0 +1,39 @@
+[data-testid="stAppViewContainer"]:has(.st-key-profile_page) { background: radial-gradient(ellipse at 85% 0%,#daf5e6,transparent 50%),linear-gradient(130deg,#f9fcfc,#effaf5) !important; }
+.st-key-user_page_content:has(.st-key-profile_page) { padding: 0 28px 28px !important; }
+.st-key-profile_page { gap: 18px !important; }
+.profile-heading { position: relative; display: flex; align-items: center; gap: 24px; min-height: 150px; overflow: hidden; padding: 20px 12px; box-sizing: border-box; }
+.profile-heading::after { content:''; position: absolute; bottom:-80px; right:-8%; width:75%; height:150px; background:#b9eacb66; border-radius:50%; transform:rotate(-7deg); z-index:0; }
+.profile-heading-icon { display:flex; align-items:center; justify-content:center; flex:0 0 76px; height:76px; border-radius:18px; background:linear-gradient(135deg,#75d34e,#149633 70%,#08752b); box-shadow:0 4px 8px #237e2215; }
+.profile-heading-icon svg { width:48px; height:48px; }
+.st-key-profile_page .profile-heading h1 { color:#0c1425 !important; font-family:'Segoe UI',sans-serif; font-size:clamp(26px,2.5vw,42px) !important; font-weight:800 !important; padding:0 !important; margin:0 0 8px !important; line-height:1.2; }
+.profile-heading p { font-size:18px; color:#17263a; margin:0; }
+.profile-heading > div { position:relative; z-index:1; }
+.profile-heading-art { position:absolute; right:6%; top:8px; width:280px; height:150px; transform:skew(-7deg); }
+.st-key-profile_page [data-baseweb="tab-list"] { gap:4px; background:transparent; border-bottom:1px solid #d4e5dd; }
+.st-key-profile_page [data-baseweb="tab"] { min-height:52px; padding:10px 26px; border:1px solid #dce9e4; border-radius:14px 14px 0 0; background:#ffffffb0; }
+.st-key-profile_page [data-baseweb="tab"] p { font-size:19px !important; font-weight:650 !important; }
+.st-key-profile_page [data-baseweb="tab"][aria-selected="true"] { color:#14752a; background:white; }
+.st-key-profile_page [data-baseweb="tab-highlight"] { background:#148c2b; height:4px; }
+.st-key-profile_page [data-baseweb="tab-panel"] { padding-top:24px; }
+.st-key-profile_page .st-key-profile_identity,
+.st-key-profile_page :is(.st-key-profile_contact,.st-key-profile_password) [data-testid="stForm"] { padding:22px 28px !important; border:1px solid #cfe8dd !important; border-radius:22px !important; box-shadow:0 6px 16px #34865b12; background:#ffffffed; gap:16px !important; }
+.st-key-profile_contact { margin-top:22px; }
+.st-key-profile_page .st-key-profile_contact [data-testid="stForm"] { background:linear-gradient(120deg,#fcfefc,#ecf9f1); }
+.st-key-profile_page h3,.st-key-profile_page h3 p { font-size:25px !important; font-weight:800 !important; color:#111a29 !important; padding:0 !important; margin:0 0 6px !important; }
+.st-key-profile_page h3 span[translate="no"] { background:#139136; color:white; padding:4px; border-radius:7px; font-size:25px; }
+.st-key-profile_page [data-testid="stWidgetLabel"] p { font-size:17px !important; font-weight:550 !important; color:#172632 !important; }
+.st-key-profile_page input { font-size:17px !important; min-height:42px; color:#111b2b !important; -webkit-text-fill-color:#111b2b !important; }
+.st-key-profile_page [data-baseweb="input"] { border:1px solid #b8c6d6; border-radius:8px; background:#ffffffdd; }
+.st-key-profile_page [data-baseweb="input"]:has(input:disabled) { background:#f1f4f6; }
+.st-key-profile_status [data-baseweb="input"] { width:145px; border:0; border-radius:999px; background:#ddf6d7 !important; }
+.st-key-profile_status input { text-align:center; font-weight:800; color:#12651f !important; -webkit-text-fill-color:#12651f !important; min-height:34px; }
+.st-key-profile_page [data-testid="stFormSubmitButton"] button { background:linear-gradient(120deg,#3dc13c,#00892b); color:white; border:0; border-radius:12px; padding:12px 24px; min-height:48px; margin-top:6px; }
+.st-key-profile_page [data-testid="stFormSubmitButton"] button p { font-size:16px !important; font-weight:700 !important; }
+@media(min-width:1000px) {
+    .st-key-profile_contact [data-testid="stTextInput"] { display:grid; grid-template-columns:230px minmax(0,1fr); align-items:center; gap:20px; }
+}
+@media(max-width:1000px) {
+    .profile-heading-art { width:200px; opacity:.35; right:0; }
+    .profile-heading { gap:16px; }
+    .profile-heading p { font-size:15px; }
+}

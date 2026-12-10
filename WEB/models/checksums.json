@@ -1,0 +1,30 @@
+{
+  "full_pipeline.pkl": {
+    "sha256": "104459e7bbdbf83797a9c05533027df154f187ef43b9fe61d931a7b28605c821",
+    "size_bytes": 279468
+  },
+  "best_model.pkl": {
+    "sha256": "104459e7bbdbf83797a9c05533027df154f187ef43b9fe61d931a7b28605c821",
+    "size_bytes": 279468
+  },
+  "linear_regression.pkl": {
+    "sha256": "139e4ad431c0b6505d5a9fc0e46f6a6df4a484f078bd01be6623ea7920d92525",
+    "size_bytes": 2009
+  },
+  "random_forest.pkl": {
+    "sha256": "dc5ae512e1377e4942c8a0b4b7d39bbb216aec3221419da24ed95dc4e1edf45e",
+    "size_bytes": 15022714
+  },
+  "xgboost.pkl": {
+    "sha256": "104459e7bbdbf83797a9c05533027df154f187ef43b9fe61d931a7b28605c821",
+    "size_bytes": 279468
+  },
+  "features.pkl": {
+    "sha256": "b02f408da3c1725042e07f2318bb42dfe79ac691fdb03b30c6643341532b435d",
+    "size_bytes": 185
+  },
+  "scaler.pkl": {
+    "sha256": "a9f8d43d52e3b61080e7d5938f781d73fec4732948b0ad57070ddb604ea698cf",
+    "size_bytes": 1375
+  }
+}

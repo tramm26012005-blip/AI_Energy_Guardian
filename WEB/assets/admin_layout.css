@@ -1,0 +1,342 @@
+/* Shared admin-page measurements, matched to views/admin/dashboard.py. */
+[data-testid="stMainBlockContainer"]:has(:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page)) {
+    max-width: 1650px !important;
+    width: 100% !important;
+    padding: .5rem 1.8rem .5rem !important;
+    margin-top: 0 !important;
+}
+[data-testid="stAppViewContainer"]:has(:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page)) { background: #f4f7fb !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) { gap: 16px !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(h1, h2, h3, p, table, input, button, label) { font-family: inherit; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.prediction-banner, .evaluation-header, .anomaly-heading, .dataset-header, .users-header, .history-header, .settings-header, .st-key-upload_header, .st-key-bill_header, .st-key-sim_heading, .st-key-rec_header) {
+    padding: 8px 0 12px !important;
+    margin: 0 !important;
+    gap: 12px !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.prediction-banner, .evaluation-header, .anomaly-heading, .dataset-header, .users-header, .history-header, .settings-header, .st-key-upload_header, .st-key-bill_header, .st-key-sim_heading, .st-key-rec_header) h1 {
+    font-size: 1.48rem !important;
+    font-weight: 800 !important;
+    line-height: 1.3 !important;
+    letter-spacing: -.5px !important;
+    margin: 0 0 4px !important;
+    padding: 0 !important;
+    color: #000 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.prediction-banner, .evaluation-header, .anomaly-heading, .dataset-header, .users-header, .history-header, .settings-header, .st-key-upload_header, .st-key-bill_header, .st-key-sim_heading, .st-key-rec_header) p {
+    font-size: .86rem !important;
+    font-weight: 500 !important;
+    line-height: 1.5 !important;
+    color: #000 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.evaluation-header, .dataset-header, .users-header, .history-header, .settings-header) > :is(.evaluation-symbol, .dataset-symbol, .users-symbol, .history-symbol, .settings-symbol) {
+    font-size: 30px !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.prediction-heading, .evaluation-section, .dataset-section, .users-action-title, .history-section, .settings-section) {
+    padding: 0 0 10px !important;
+    margin: 0 0 8px !important;
+    gap: 8px !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(h2, h3, .prediction-heading h2, .evaluation-section h2, .dataset-section h2, .users-action-title h2, .history-section h2, .settings-section h2) {
+    font-size: 1.05rem !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+    letter-spacing: -.2px !important;
+    padding: 0 !important;
+    color: #000 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.prediction-heading, .evaluation-section, .dataset-section, .users-action-title, .history-section, .settings-section) > span {
+    font-size: 22px !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.st-key-prediction_environment, .st-key-prediction_lags, .st-key-prediction_output,
+.st-key-model_baselines, .st-key-model_features, .st-key-model_integrity,
+.st-key-anomaly_controls, .st-key-anomaly_chart, .st-key-anomaly_advice, .st-key-anomaly_history,
+.st-key-dataset_columns, .st-key-dataset_daily, .st-key-users_list, .st-key-users_actions, .st-key-users_add,
+.st-key-history_chart, .st-key-history_table, .st-key-settings_tariff, .st-key-settings_alerts, .st-key-settings_operation,
+.st-key-upload_source_card, .st-key-upload_guide, .st-key-upload_session_note,
+.st-key-upload_empty, .st-key-upload_preview, .st-key-upload_analysis,
+.st-key-upload_rows_card, .st-key-upload_columns_card, .st-key-upload_missing_card,
+.st-key-bill_inputs, .st-key-bill_summary, .st-key-bill_presets, .st-key-bill_chart, .st-key-bill_table,
+.st-key-sim_controls, .st-key-sim_results, .st-key-sim_comparison, .st-key-sim_energy, .st-key-sim_cost,
+.st-key-rec_controls, .st-key-rec_advice, .st-key-rec_guide) {
+    border: 1px solid #e8eef5 !important;
+    border-radius: 18px !important;
+    padding: 10px 14px !important;
+    box-shadow: 0 4px 16px rgba(15,23,42,.03) !important;
+    background: #fff !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.anomaly-kpi, .dataset-kpi, .history-kpi) {
+    padding: 12px 16px !important;
+    gap: 14px !important;
+    min-height: 88px !important;
+    border-radius: 16px !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.anomaly-kpi, .dataset-kpi, .history-kpi) > :is(.symbol, .dataset-symbol, .history-symbol) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 46px !important;
+    height: 46px !important;
+    padding: 0 !important;
+    font-size: 1.45rem !important;
+    flex-shrink: 0;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.anomaly-kpi, .dataset-kpi, .history-kpi) small {
+    font-size: .82rem !important; font-weight: 600 !important; color: #000 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.anomaly-kpi, .dataset-kpi, .history-kpi) strong {
+    font-size: 1.22rem !important; font-weight: 800 !important; line-height: 1.2 !important;
+    letter-spacing: -.3px; color: #000;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.anomaly-kpi, .dataset-kpi, .history-kpi) .detail {
+    font-size: .78rem !important; font-weight: 500; margin-top: 3px; color: #000 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [data-testid="stMarkdownContainer"] p {
+    font-size: .86rem; line-height: 1.5;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) label [data-testid="stMarkdownContainer"] p {
+    font-size: .82rem !important; font-weight: 600 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [data-testid="stCaptionContainer"] p {
+    font-size: .78rem !important; line-height: 1.5 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(input, [data-baseweb="select"]) { font-size: .86rem !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) button p { font-size: .86rem !important; font-weight: 650 !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.st-key-prediction_submit, [data-testid="stFormSubmitButton"]) button {
+    min-height: 42px !important; border-radius: 12px !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [role="tab"] { min-height: 42px !important; padding: 8px 16px !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [data-testid="stAlert"] { padding: 10px 14px !important; border-radius: 12px !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.evaluation-table, .dataset-table, .users-table, .history-table) { font-size: .8rem !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.evaluation-table, .dataset-table, .users-table, .history-table) th {
+    font-size: .74rem !important; font-weight: 650 !important; padding: 7px 8px !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.evaluation-table, .dataset-table, .users-table, .history-table) td {
+    font-size: .78rem !important; padding: 7px 8px !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.users-badge, .history-badge) { font-size: .78rem !important; padding: 4px 10px !important; }
+.st-key-settings_page [data-testid="stForm"] {
+    background: transparent !important; padding: 0 !important; border: 0 !important; box-shadow: none !important;
+}
+@media (max-width: 700px) {
+    [data-testid="stMainBlockContainer"]:has(:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page)) { padding-inline: 1rem !important; }
+}
+
+/* Prediction-specific accents with the overview's shared type scale. */
+.st-key-prediction_page .prediction-banner {
+    justify-content: flex-start;
+}
+.st-key-prediction_page .prediction-logo {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-width: 46px; height: 46px; border-radius: 12px; background: #25b942; color: #fff;
+    font-size: 34px; flex-shrink: 0;
+}
+.st-key-prediction_page .prediction-heading {
+    padding: 8px 10px !important;
+    margin-bottom: 6px !important;
+    border-radius: 10px !important;
+    background: linear-gradient(100deg, #e7f8e6, #e0f5dc) !important;
+}
+.st-key-prediction_page .prediction-input-label {
+    display: flex; align-items: center; gap: 8px;
+    font-size: .82rem; font-weight: 600; color: #000;
+}
+.st-key-prediction_page .prediction-input-label .prediction-symbol { font-size: 20px; }
+.st-key-prediction_page .prediction-version { font-size: .82rem; color: #000; }
+.st-key-prediction_page .prediction-version strong {
+    display: inline-block; margin-left: 6px; padding: 3px 10px;
+    font-size: .82rem; color: #087d30; background: #def8de; border-radius: 999px;
+}
+.st-key-prediction_page [data-testid="stExpander"] > details {
+    border-color: #cce7d3; border-radius: 10px; background: #f5fcf5;
+}
+.st-key-prediction_page [data-testid="stExpander"] summary { font-size: .86rem; }
+
+/* Compact spacing between the evaluation heading and status notice. */
+.st-key-model_evaluation { gap: 4px !important; }
+.st-key-model_evaluation .evaluation-header {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+.st-key-model_evaluation .evaluation-header h1 { margin-bottom: 0 !important; }
+.st-key-model_evaluation [data-testid="stAlert"] { margin-block: 0 !important; }
+
+.st-key-model_evaluation [data-testid="stElementContainer"]:has(.evaluation-header) {
+    margin-bottom: -10px !important;
+}
+
+/* Compact the prediction header and introductory notices. */
+.st-key-prediction_page { gap: 8px !important; }
+.st-key-prediction_page .prediction-banner {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+.st-key-prediction_page [data-testid="stElementContainer"]:has(.prediction-banner) {
+    margin-bottom: -8px !important;
+}
+.st-key-prediction_page [data-testid="stAlert"] { margin-block: 0 !important; }
+.st-key-prediction_page .prediction-version { padding-block: 0; }
+
+/* Keep dataset statistics close to the page heading. */
+.st-key-dataset_page { gap: 8px !important; }
+.st-key-dataset_page .dataset-header {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+.st-key-dataset_page [data-testid="stElementContainer"]:has(.dataset-header) {
+    margin-bottom: -8px !important;
+}
+
+/* Compact the account-management heading above its tabs. */
+.st-key-users_page { gap: 8px !important; }
+.st-key-users_page .users-header {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+.st-key-users_page [data-testid="stElementContainer"]:has(.users-header) {
+    margin-bottom: -8px !important;
+}
+
+/* Compact the history heading above the statistics row. */
+.st-key-history_page { gap: 8px !important; }
+.st-key-history_page .history-header {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+.st-key-history_page [data-testid="stElementContainer"]:has(.history-header) {
+    margin-bottom: -8px !important;
+}
+
+.st-key-prediction_model_status [data-testid="stAlert"] {
+    background: #ccebd8 !important;
+    border: 1px solid #9bcdae !important;
+    color: #075538 !important;
+}
+.st-key-prediction_model_status [data-testid="stAlert"] > div {
+    background: transparent !important;
+}
+
+/* Soft color accents on the prediction input panels. */
+.st-key-prediction_page .st-key-prediction_environment {
+    background: linear-gradient(140deg, #fff 35%, #eef8ff) !important;
+    border-color: #cee3ed !important;
+}
+.st-key-prediction_page .st-key-prediction_lags {
+    background: linear-gradient(140deg, #fff 35%, #eefaf0) !important;
+    border-color: #cce5d2 !important;
+}
+.st-key-prediction_page .prediction-heading {
+    background: linear-gradient(100deg, #e2f7df, #d6efcc) !important;
+}
+.st-key-prediction_temperature_control .prediction-input-label .prediction-symbol { color: #c46621; }
+.st-key-prediction_humidity_control .prediction-input-label .prediction-symbol { color: #168ac2; }
+.st-key-prediction_hour_control .prediction-input-label .prediction-symbol { color: #087e5d; }
+
+/* Narrow the vertical gap between the three settings sections. */
+.st-key-settings_page [data-testid="stForm"] > [data-testid="stVerticalBlock"] {
+    gap: 14px !important;
+}
+.st-key-settings_page [data-testid="stForm"] > div > [data-testid="stVerticalBlock"] {
+    gap: 14px !important;
+}
+
+/* Compact the content inside each settings card. */
+.st-key-settings_page :is(.st-key-settings_tariff, .st-key-settings_alerts, .st-key-settings_operation) {
+    gap: 8px !important;
+}
+.st-key-settings_page .settings-section {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+.st-key-settings_page :is(.st-key-settings_tariff, .st-key-settings_alerts, .st-key-settings_operation) [data-testid="stElementContainer"]:has(.settings-section) {
+    margin-bottom: -8px !important;
+}
+
+/* Final shared rhythm for all sidebar pages. Earlier color accents remain scoped. */
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) { gap: 12px !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.prediction-banner, .evaluation-header, .anomaly-heading, .dataset-header, .users-header, .history-header, .settings-header, .st-key-upload_header, .st-key-bill_header, .st-key-sim_heading, .st-key-rec_header) {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    margin: 0 !important;
+    gap: 4px !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [data-testid="stElementContainer"]:has(:is(.prediction-banner, .evaluation-header, .anomaly-heading, .dataset-header, .users-header, .history-header, .settings-header, .st-key-upload_header, .st-key-bill_header, .st-key-sim_heading, .st-key-rec_header)) {
+    margin-bottom: 0 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(.prediction-banner, .evaluation-header, .anomaly-heading, .dataset-header, .users-header, .history-header, .settings-header, .st-key-upload_header, .st-key-bill_header, .st-key-sim_heading, .st-key-rec_header) [data-testid="stCaptionContainer"] p {
+    font-size: .86rem !important; font-weight: 500 !important; color: #000 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [data-testid="stHorizontalBlock"] { column-gap: 1rem !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [data-testid="stMetricValue"],
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [data-testid="stMetricValue"] > div {
+    font-size: 1.22rem !important; font-weight: 800 !important; line-height: 1.25 !important;
+    color: #000 !important; white-space: normal;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) [data-testid="stMetricLabel"] p {
+    font-size: .82rem !important; font-weight: 600 !important;
+}
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(ul, ol, li, .rec-alert p) { font-size: .86rem !important; line-height: 1.5 !important; }
+:is(.st-key-prediction_page, .st-key-model_evaluation, .st-key-anomaly_page, .st-key-dataset_page, .st-key-users_page, .st-key-history_page, .st-key-settings_page, .st-key-upload_page, .st-key-bill_page, .st-key-sim_page, .st-key-rec_page) :is(h4, .rec-alert h4, .upload-empty-copy h3) {
+    font-size: 1.05rem !important; font-weight: 700 !important; line-height: 1.4 !important;
+}
+.st-key-upload_page .st-key-upload_header h1::after { display: none; }
+.st-key-upload_page .st-key-upload_source_card h3 { max-width: none; }
+.st-key-upload_page .upload-empty-state { min-height: 88px; padding: 8px 0; }
+.st-key-upload_page .upload-empty-copy p { font-size: .86rem !important; }
+.st-key-upload_page .upload-file-art {
+    top: 0;
+    right: 20px;
+    transform: scale(.8);
+    transform-origin: right top;
+}
+.st-key-rec_page .rec-alert { padding: 10px 14px; gap: 10px; }
+.st-key-rec_page .rec-alert-icon { font-size: 1.25rem; flex-basis: 1.5rem; }
+.st-key-rec_page :is(.st-key-rec_fridge, .st-key-rec_ac, .st-key-rec_standby) { padding: 10px 14px !important; }
+
+/* Give the upload title a little breathing room above its description. */
+.st-key-upload_page .st-key-upload_header { gap: 8px !important; }
+.st-key-upload_page .st-key-upload_header h1 { margin-bottom: 6px !important; }
+
+/* Tighter introductory spacing on model evaluation. */
+.st-key-model_evaluation { gap: 6px !important; }
+.st-key-model_evaluation .evaluation-header { padding-block: 0 !important; }
+.st-key-model_evaluation [data-testid="stElementContainer"]:has(.evaluation-header) {
+    margin-bottom: -8px !important;
+}
+.st-key-model_evaluation [data-testid="stAlert"] {
+    padding: 6px 10px !important;
+    margin-block: 0 !important;
+}
+
+/* Even spacing within personalized recommendation cards. */
+.st-key-rec_page .st-key-rec_advice { gap: 18px !important; }
+.st-key-rec_page .st-key-rec_advice > [data-testid="stElementContainer"]:has(h3) {
+    margin-bottom: 8px;
+}
+.st-key-rec_page .rec-alert { padding: 12px 16px; gap: 12px; }
+.st-key-rec_page .rec-alert h4 { margin-bottom: 6px; }
+
+/* Add breathing room below the energy-saving guide heading. */
+.st-key-rec_page .st-key-rec_guide { gap: 18px !important; }
+.st-key-rec_page .st-key-rec_guide > [data-testid="stElementContainer"]:has(h3) {
+    margin-bottom: 6px;
+}
+
+/* More room inside the three energy-saving guide cards. */
+.st-key-rec_page :is(.st-key-rec_fridge, .st-key-rec_ac, .st-key-rec_standby) {
+    padding: 16px 18px !important;
+    min-height: 180px;
+}
+.st-key-rec_page :is(.st-key-rec_fridge, .st-key-rec_ac, .st-key-rec_standby) li {
+    padding-block: 4px;
+    line-height: 1.6 !important;
+}
+.st-key-rec_page :is(.st-key-rec_fridge, .st-key-rec_ac, .st-key-rec_standby) ul {
+    margin-top: 14px;
+    margin-bottom: 4px;
+}

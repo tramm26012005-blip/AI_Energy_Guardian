@@ -1,0 +1,130 @@
+/* Presentation of the existing what-if calculation. */
+[data-testid="stAppViewContainer"]:has(.st-key-sim_page) {
+    background: radial-gradient(ellipse at 70% 0%,#e3f5e8,transparent 55%),linear-gradient(135deg,#f7fcfa,#eaf8f1) !important;
+}
+.st-key-user_page_content:has(.st-key-sim_page) { padding: 18px 24px 26px !important; }
+.st-key-sim_page { gap: 22px !important; }
+.st-key-sim_page .st-key-sim_heading { position: relative; padding: 4px 0 18px !important; gap: 8px !important; }
+.st-key-sim_page .st-key-sim_heading h1 { font-size: clamp(1.5rem,1.9vw,2.3rem) !important; color: #0b1423 !important; line-height: 1.2; padding: 0 !important; }
+.st-key-sim_page .st-key-sim_heading [data-testid="stCaptionContainer"] p { font-size: 1rem !important; color: #344154 !important; }
+.st-key-sim_page :is(.st-key-sim_controls,.st-key-sim_results,.st-key-sim_energy,.st-key-sim_cost) {
+    padding: 22px 26px !important; border: 1px solid #d4e9e0 !important;
+    border-radius: 26px !important; background: #ffffffed !important;
+    box-shadow: 0 5px 15px #286a4710; gap: 14px !important;
+}
+.st-key-sim_page :is(h3,h3 *) { color: #111b27; }
+.st-key-sim_page h3 { font-size: clamp(1.1rem,1.3vw,1.5rem) !important; font-weight: 800 !important; padding: 0 !important; margin: 0 !important; }
+.st-key-sim_page h3 span[translate="no"] { color: #118125 !important; font-size: 28px !important; }
+.st-key-sim_page [data-testid="stCaptionContainer"] p { font-size: .9rem !important; line-height: 1.5 !important; color: #3e4c58 !important; }
+.st-key-sim_controls [data-testid="stSlider"] { padding: 8px 4px 12px; border-bottom: 1px solid #edf3ee; }
+.st-key-sim_controls [data-testid="stWidgetLabel"] p { font-size: 1rem !important; font-weight: 650 !important; color: #17242c !important; }
+.st-key-sim_controls [role="slider"] { background: #68bd59; border: 2px solid #1c8b2f; }
+.st-key-sim_controls [data-testid="stAlert"] { background: #eaf8ed; border-radius: 14px; color: #15512b; }
+.st-key-sim_results :is(.st-key-sim_before_energy,.st-key-sim_after_energy,.st-key-sim_before_cost,.st-key-sim_after_cost) {
+    background: #f5f9f9; padding: 14px 18px; border-radius: 14px; margin-bottom: 10px;
+}
+.st-key-sim_page .st-key-sim_results [data-testid="stMetricLabel"] p { font-size: .95rem !important; font-weight: 500 !important; color: #263340 !important; }
+.st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"],
+.st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"] * { font-size: clamp(1.15rem,1.4vw,1.7rem) !important; font-weight: 800 !important; line-height: 1.3 !important; color: #11202c !important; white-space: normal; }
+.st-key-sim_page .st-key-sim_results :is(.st-key-sim_after_energy,.st-key-sim_after_cost) [data-testid="stMetricValue"],
+.st-key-sim_page .st-key-sim_results :is(.st-key-sim_after_energy,.st-key-sim_after_cost) [data-testid="stMetricValue"] * { color: #137b25 !important; }
+.st-key-sim_results [data-testid="stAlert"] { background: linear-gradient(110deg,#e9f9df,#def7df); border: 0; border-radius: 15px; padding: 16px 20px; }
+.st-key-sim_results [data-testid="stAlert"] p { font-size: 1.15rem !important; font-weight: 750 !important; color: #125122 !important; }
+.st-key-sim_energy,.st-key-sim_cost { min-height: 350px; }
+@media(max-width:800px) {
+    .st-key-user_page_content:has(.st-key-sim_page) { padding: 14px !important; }
+    .st-key-sim_page :is(.st-key-sim_controls,.st-key-sim_results,.st-key-sim_energy,.st-key-sim_cost) { padding: 18px !important; }
+}
+
+/* Match the reference's horizontal control rows and compact result tiles. */
+.st-key-sim_page .st-key-sim_heading { min-height: 84px; padding-left: 82px !important; justify-content: center; }
+.st-key-sim_heading h1 span[translate="no"] {
+    position: absolute; left: 0; top: 6px; width: 62px; height: 62px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 15px; background: linear-gradient(140deg,#9fe18b,#269b25);
+    color: white !important; font-size: 40px !important;
+}
+.st-key-sim_page .st-key-sim_controls,
+.st-key-sim_page .st-key-sim_results { min-height: 430px; padding: 22px 26px !important; }
+.sim-control-label { display: flex; align-items: center; gap: 12px; min-height: 54px; border-bottom: 1px solid #edf3ef; }
+.sim-control-label strong { font-size: .95rem; line-height: 1.4; color: #102124; }
+.sim-control-icon { display: inline-flex; justify-content: center; align-items: center; flex: 0 0 38px; height: 38px; border-radius: 50%; background: #edf9ed; color: #267c28; font: 25px 'Material Symbols Rounded'; font-feature-settings: 'liga'; }
+.sim-control-reading { padding: 11px 5px; background: #edf9ec; color: #154d24; border-radius: 11px; text-align: center; font-size: 1rem; font-weight: 750; white-space: nowrap; }
+.st-key-sim_controls [data-testid="stSlider"] { padding: 12px 0 0 !important; border: 0 !important; }
+.st-key-sim_controls [data-testid="stSliderTickBar"] { display: none; }
+.st-key-sim_controls [data-testid="stSliderThumbValue"] { background: #e3f8df; border-radius: 999px; color: #176324; padding: 4px 10px; font-weight: 700; }
+.st-key-sim_results :is(.st-key-sim_before_energy,.st-key-sim_after_energy,.st-key-sim_before_cost,.st-key-sim_after_cost) { position: relative; padding: 12px 14px 12px 65px; min-height: 100px; box-sizing: border-box; }
+.st-key-sim_results :is(.st-key-sim_before_energy,.st-key-sim_after_energy,.st-key-sim_before_cost,.st-key-sim_after_cost)::before {
+    content: 'bolt'; position: absolute; left: 12px; top: 18px; width: 40px; height: 44px;
+    display: flex; justify-content: center; align-items: center; background: #fff8e6; color: #d49416;
+    border-radius: 50%; font: 30px 'Material Symbols Rounded'; font-feature-settings: 'liga';
+}
+.st-key-sim_results :is(.st-key-sim_before_cost,.st-key-sim_after_cost)::before { content: 'account_balance_wallet'; }
+.st-key-sim_results :is(.st-key-sim_after_energy,.st-key-sim_after_cost)::before { background: #eaf9df; color: #19822a; }
+.st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"],
+.st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"] * { font-size: clamp(18px,1.35vw,25px) !important; }
+.st-key-sim_results [data-testid="stMetricDelta"] { border-radius: 999px; }
+.st-key-sim_results [data-testid="stAlert"] { margin-top: 6px; }
+.st-key-sim_page .st-key-sim_results [data-testid="stAlert"] p { font-size: 1.2rem !important; line-height: 1.4 !important; }
+@media (max-width:1000px) {
+    .sim-control-label { gap: 6px; }
+    .sim-control-label strong { font-size: .8rem; }
+    .sim-control-icon { flex-basis: 28px; height: 28px; font-size: 20px; }
+    .st-key-sim_results :is(.st-key-sim_before_energy,.st-key-sim_after_energy,.st-key-sim_before_cost,.st-key-sim_after_cost) { padding-left: 46px; }
+    .st-key-sim_results :is(.st-key-sim_before_energy,.st-key-sim_after_energy,.st-key-sim_before_cost,.st-key-sim_after_cost)::before { left: 6px; width: 30px; font-size: 24px; }
+}
+
+/* Keep titles and result text readable rather than inheriting compact paragraph sizes. */
+.st-key-sim_page h3,
+.st-key-sim_page h3 :is(p,strong,div) { font-size: 24px !important; font-weight: 800 !important; line-height: 1.25 !important; }
+.st-key-sim_page .sim-control-label strong { font-size: 19px !important; }
+.st-key-sim_page .sim-control-reading { font-size: 19px; }
+.st-key-sim_page .st-key-sim_results [data-testid="stMetricLabel"] p { font-size: 18px !important; }
+.st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"],
+.st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"] * { font-size: 28px !important; }
+.st-key-sim_page :is(.st-key-sim_controls,.st-key-sim_results,.st-key-sim_energy,.st-key-sim_cost) > [data-testid="stElementContainer"] > [data-testid="stCaptionContainer"] p { font-size: 17px !important; }
+@media(max-width:1000px) {
+    .st-key-sim_page h3,.st-key-sim_page h3 :is(p,strong,div) { font-size: 20px !important; }
+    .st-key-sim_page .sim-control-label strong { font-size: 14px !important; }
+    .st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"],.st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"] * { font-size: 20px !important; }
+}
+
+/* Win over shared user/admin heading styles without affecting other pages. */
+.st-key-user_page_content .st-key-sim_page h3,
+.st-key-user_page_content .st-key-sim_page h3 :is(p,strong,div) {
+    font-size: 25px !important; line-height: 1.3 !important; font-weight: 800 !important;
+}
+.st-key-user_page_content .st-key-sim_page .st-key-sim_heading h1 {
+    font-size: 34px !important; line-height: 1.2 !important;
+    overflow: visible !important;
+}
+.st-key-user_page_content .st-key-sim_page .st-key-sim_heading h1 span[translate="no"] {
+    left: -82px !important; top: 0;
+}
+.st-key-user_page_content .st-key-sim_page .st-key-sim_heading [data-testid="stCaptionContainer"] p {
+    font-size: 18px !important;
+}
+.st-key-user_page_content .st-key-sim_page [data-testid="stCaptionContainer"] p { font-size: 16px !important; }
+.st-key-user_page_content .st-key-sim_page .st-key-sim_results [data-testid="stAlert"] p { font-size: 24px !important; }
+
+/* Give the simulator title and subtitle a little more breathing room. */
+.st-key-user_page_content .st-key-sim_page .st-key-sim_heading {
+    gap: 12px !important;
+    padding-bottom: 24px !important;
+}
+.st-key-user_page_content .st-key-sim_page .st-key-sim_heading h1 {
+    margin-bottom: 6px !important;
+}
+
+/* Slightly smaller simulator typography for a more compact, balanced layout. */
+.st-key-user_page_content .st-key-sim_page .st-key-sim_heading h1 { font-size: 30px !important; }
+.st-key-user_page_content .st-key-sim_page .st-key-sim_heading [data-testid="stCaptionContainer"] p { font-size: 16px !important; }
+.st-key-user_page_content .st-key-sim_page h3,
+.st-key-user_page_content .st-key-sim_page h3 :is(p,strong,div) { font-size: 22px !important; }
+.st-key-user_page_content .st-key-sim_page .sim-control-label strong { font-size: 16px !important; }
+.st-key-user_page_content .st-key-sim_page .sim-control-reading { font-size: 17px; }
+.st-key-user_page_content .st-key-sim_page .st-key-sim_results [data-testid="stMetricLabel"] p { font-size: 16px !important; }
+.st-key-user_page_content .st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"],
+.st-key-user_page_content .st-key-sim_page .st-key-sim_results [data-testid="stMetricValue"] * { font-size: 23px !important; }
+.st-key-user_page_content .st-key-sim_page [data-testid="stCaptionContainer"] p { font-size: 14px !important; }
+.st-key-user_page_content .st-key-sim_page .st-key-sim_results [data-testid="stAlert"] p { font-size: 20px !important; }

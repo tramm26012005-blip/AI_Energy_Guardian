@@ -1,0 +1,48 @@
+.stApp:has(.st-key-data_reference) { background: radial-gradient(ellipse at 80% 0,#daf3e5aa,transparent 42%),#f5fbf9; }
+[data-testid="stMainBlockContainer"]:has(.st-key-data_reference) {
+    margin-top: 0 !important;
+    padding: 16px 20px 24px !important;
+    max-width: 1800px;
+}
+.st-key-data_reference { gap: 15px !important; }
+.data-symbol { font-family: 'Material Symbols Rounded'; font-feature-settings: 'liga'; font-style: normal; font-weight: 400; color: #008321; display: inline-flex; justify-content: center; align-items: center; flex-shrink: 0; }
+.data-title { display: flex; align-items: center; gap: 24px; padding-bottom: 8px; }
+.data-title > .data-symbol { font-size: 46px; }
+.data-title h1 { font-size: clamp(24px,2.2vw,34px); font-weight: 800; letter-spacing: -.6px; line-height: 1.25; margin: 0; padding: 0; color: #0a1020; }
+.data-title p { margin: 4px 0 0; font-size: 14px; color: #0a1020; }
+.data-kpi { display: flex; gap: 18px; align-items: center; box-sizing: border-box; height: 100%; min-height: 100px; padding: 14px 18px; border: 1px solid #c7ecd2; border-radius: 22px; background: linear-gradient(125deg,#fff,#e0fbe4); box-shadow: 0 3px 6px #144e2410; }
+.data-kpi > .data-symbol { height: 66px; width: 66px; border-radius: 50%; font-size: 40px; background: #d5f6d5; }
+.data-kpi label { font-size: 14px; font-weight: 750; display: block; color: #101421; }
+.data-kpi strong { font-size: clamp(22px,1.9vw,30px); font-weight: 800; color: #074e13; white-space: nowrap; line-height: 1.4; }
+.data-kpi strong small { font-size: 15px; font-weight: 600; }
+.data-kpi.blue { background: linear-gradient(125deg,#fff,#e1f2ff); border-color: #bbdefb; }
+.data-kpi.blue > .data-symbol { background: #d7ecff; color: #006edc; }
+.data-kpi.amber { background: linear-gradient(125deg,#fff,#fff5db); border-color: #f6e4ba; }
+.data-kpi.amber > .data-symbol { background: #fff1ca; color: #ef9000; }
+.data-kpi.red { background: linear-gradient(125deg,#fff,#ffe5eb); border-color: #f4ced8; }
+.data-kpi.red > .data-symbol { background: #ffdce3; color: #f52642; }
+.data-kpi:is(.red,.amber,.blue) strong { color: #0d1320; }
+:is(.st-key-data_files,.st-key-data_chart,.st-key-data_summary) { border: 1px solid #dce9ed !important; border-radius: 22px !important; padding: 16px !important; background: #ffffffed; box-shadow: 0 3px 10px #163b2510; gap: 10px !important; }
+.data-heading { display: flex; align-items: center; gap: 16px; }
+.data-heading > .data-symbol { font-size: 32px; }
+.data-heading h2 { font-size: 21px; font-weight: 800; padding: 0; margin: 0; color: #0b1020; letter-spacing: -.35px; }
+.st-key-data_table_head { background: linear-gradient(#e0f5e7,#d7f0e0); padding: 8px 12px; border-radius: 12px 12px 0 0; }
+.st-key-data_table_head p { font-size: 13px; color: #102b23; }
+[class*='st-key-data_file_'] { padding: 4px 10px; border-bottom: 1px solid #e7eef2; }
+[class*='st-key-data_file_']:nth-child(even) { background: #f3f8fb; }
+[class*='st-key-data_file_'] p { font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
+[class*='st-key-data_file_'] button { padding: 3px; min-height: 29px; border: 0; background: transparent; color: #008b25; }
+[class*='st-key-data_delete_'] button { color: #f0293b; }
+[class*='st-key-data_file_'] button:disabled { opacity: .3; }
+.data-badge { display: inline-block; border-radius: 99px; padding: 3px 10px; font-size: 12px; white-space: nowrap; }
+.data-badge.valid { background: #daf8dd; color: #007319; }
+.data-badge.warning { background: #fff0c8; color: #b76b00; }
+.data-summary { border: 1px solid #e5edf0; border-radius: 12px; padding: 0 12px; margin-top: 6px; }
+.data-summary > div { display: flex; align-items: center; gap: 15px; padding: 14px 0; border-bottom: 1px solid #e8eef0; }
+.data-summary > div:last-child { border: 0; }
+.data-summary .data-symbol { font-size: 26px; }
+.data-summary label { flex: 1; font-size: 14px; color: #101421; }
+.data-summary strong { font-size: 19px; color: #075414; font-weight: 800; white-space: nowrap; }
+.data-summary > div:last-child .data-symbol { color: #e72232; }
+@media(max-width:1200px) { .data-kpi { gap: 10px; padding: 12px; } .data-kpi > .data-symbol { width: 44px; height: 44px; font-size: 30px; } .data-kpi strong { font-size: 22px; white-space: normal; } .data-kpi strong small { font-size: 12px; } .data-heading h2 { font-size: 18px; } .data-summary strong { font-size: 16px; } }
+@media(max-width:700px) { .data-title { gap: 12px; } .data-title h1 { font-size: 25px; } .data-summary label { font-size: 13px; } }
